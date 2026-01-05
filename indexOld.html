@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <title>Suzuna's Frontend Mentor | Weather app</title>
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <!-- Bootstrap link -->
+    <!-- <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    /> -->
+    <!-- <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script> -->
+
+    <!-- FontAwesome link -->
+    <script
+      src="https://kit.fontawesome.com/1cca408388.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Google font links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Momo+Trust+Sans:wght@200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS link -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <header class="header" id="#top">
+      <nav class="navbar">
+        <a href="#" class="logo">
+          <img
+            src="./assets/images/logo.svg"
+            alt="weather website logo"
+            style="width: 10%"
+          />
+        </a>
+        <div class="input-group">
+          <img src="./assets/images/icon-units.svg" alt="setting diale logo" />
+          <label class="input-group-setting" for="inputGroupSelectSetting">Units</label>
+          <select class="form-select" id="inputGroupSelectSetting">
+            <optgroup label="Temperature">
+              <option value="1">Celsius</option>
+              <option value="2">Fahrenheit</option>
+            </optgroup>
+            <optgroup label="Wind Speed">
+              <option value="3">km/h</option>
+              <option value="4">mph</option>
+            </optgroup>
+            <optgroup label="Precipitation">
+              <option value="5">Millimeters</option>
+            </optgroup>
+          </select>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Main area -->
+      <div>
+        <h1>How's the sky looking today?</h1>
+        <!-- <div class="search-var"></div> -->
+        <form action="search">
+          <div class="search-var">
+            <i class="fa-solid fa-magnifying-glass"></i
+            ><input type="text" placeholder="Search for a place." />
+          </div>
+
+          <button class="btn btn-search">Search</button>
+        </form>
+      </div>
+
+      <!-- Main Containers Here !!! -->
+      <div class="cards">
+        <div class="card card-main">
+          <div>
+            <h5 class="card-title">Name of the place which is searched</h5>
+            <h6 class="card-subtitle mb-10 text-body-secondary">
+              Date, month and year
+            </h6>
+          </div>
+          <div>
+            <img src="" alt="" />
+            <!-- Get an image of the weather from API?? -->
+            <p class="card-text" id="main-degree">C Degrees</p>
+          </div>
+        </div>
+        <div class="container-details">
+          <div class="card card-detail1">
+            <h6 class="card-subtitle mb-10 text-body-secondary">Feels Like</h6>
+            <p class="card-text">C Degrees</p>
+          </div>
+          <div class="card card-detail2">
+            <h6 class="card-subtitle mb-10 text-body-secondary">Humidity</h6>
+            <p class="card-text">%</p>
+          </div>
+          <div class="card card-detail3">
+            <h6 class="card-subtitle mb-10 text-body-secondary">Wind</h6>
+            <p class="card-text">km/h</p>
+          </div>
+          <div class="card card-detail4">
+            <h6 class="card-subtitle mb-10 text-body-secondary">
+              Precipitation
+            </h6>
+            <p class="card-text">mm</p>
+          </div>
+        </div>
+        <div class="container-daily">
+          <h5>Daily forecast</h5>
+          <div class="card card-daily1">
+            <p class="day">Sunday</p>
+            <img src="" alt="" /><!-- Get an image of the weather from API?? -->
+            <p class="temp">Highest temp, Lowest temp</p>
+          </div>
+          <div class="card card-daily2">
+            <p class="day">Sunday</p>
+            <img src="" alt="" /><!-- Get an image of the weather from API?? -->
+            <p class="temp">Highest temp, Lowest temp</p>
+          </div>
+          <div class="card card-daily3">
+            <p class="day">Sunday</p>
+            <img src="" alt="" /><!-- Get an image of the weather from API?? -->
+            <p class="temp">Highest temp, Lowest temp</p>
+          </div>
+          <div class="card card-daily4">
+            <p class="day">Sunday</p>
+            <img src="" alt="" /><!-- Get an image of the weather from API?? -->
+            <p class="temp">Highest temp, Lowest temp</p>
+          </div>
+          <div class="card card-daily5">
+            <p class="day">Sunday</p>
+            <img src="" alt="" /><!-- Get an image of the weather from API?? -->
+            <p class="temp">Highest temp, Lowest temp</p>
+          </div>
+          <div class="card card-daily6">
+            <p class="day">Sunday</p>
+            <img src="" alt="" /><!-- Get an image of the weather from API?? -->
+            <p class="temp">Highest temp, Lowest temp</p>
+          </div>
+          <div class="card card-daily7">
+            <p class="day">Sunday</p>
+            <img src="" alt="" /><!-- Get an image of the weather from API?? -->
+            <p class="temp">Highest temp, Lowest temp</p>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h5>Hourly forecast</h5>
+        <div class="input-group">
+          <label class="input-group-hourly" for="inputGroupSelectHourly"
+            >Hourly</label
+          >
+          <select class="form-select" id="inputGroupSelectHourly">
+            <option value="1">Monday</option>
+            <option value="2">Tuesday</option>
+            <option value="3">Wednesday</option>
+            <option value="4">Thuresday</option>
+            <option value="5">Friday</option>
+            <option value="6">Saturday</option>
+            <option value="7">Sunday</option>
+          </select>
+        </div>
+
+        <div class="card card-hourly1">
+          <img src="" alt="" /><!-- Get an image of the weather from API?? -->
+          <p class="time">3PM</p>
+          <p class="temp">Highest temp</p>
+        </div>
+        <div class="card card-hourly2">
+          <img src="" alt="" /><!-- Get an image of the weather from API?? -->
+          <p class="time">4PM</p>
+          <p class="temp">Highest temp</p>
+        </div>
+        <div class="card card-hourly3">
+          <img src="" alt="" /><!-- Get an image of the weather from API?? -->
+          <p class="time">5PM</p>
+          <p class="temp">Highest temp</p>
+        </div>
+        <div class="card card-hourly4">
+          <img src="" alt="" /><!-- Get an image of the weather from API?? -->
+          <p class="time">6PM</p>
+          <p class="temp">Highest temp</p>
+        </div>
+        <div class="card card-hourly5">
+          <img src="" alt="" /><!-- Get an image of the weather from API?? -->
+          <p class="time">7PM</p>
+          <p class="temp">Highest temp</p>
+        </div>
+        <div class="card card-hourly6">
+          <img src="" alt="" /><!-- Get an image of the weather from API?? -->
+          <p class="time">8PM</p>
+          <p class="temp">Highest temp</p>
+        </div>
+        <div class="card card-hourly7">
+          <img src="" alt="" /><!-- Get an image of the weather from API?? -->
+          <p class="time">9PM</p>
+          <p class="temp">Highest temp</p>
+        </div>
+        <div class="card card-hourly8">
+          <img src="" alt="" /><!-- Get an image of the weather from API?? -->
+          <p class="time">10PM</p>
+          <p class="temp">Highest temp</p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="attribution">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a
+        >. Coded by <a href="#">Your Name Here</a>.
+      </div>
+    </footer>
+  </body>
+</html>

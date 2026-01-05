@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: rgb(3, 1, 45);
+  color: white;
+}
+
+header {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+#searchBtn.active {
+  display: block;
+}
+
+#contents {
+  padding: 20px 40px 30px;
+}
+
+#get-country {
+  background-color: blue;
+  max-width: 100%;
+  height: auto;
+  padding: 20px;
+}
+/* .location-name {
+
+} */
+
+#get-current-weather {
+  width: 100%;
+  height: auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+#get-daily-forecast {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px auto;
+
+}
+
+.get-hourly-forecast {
+  display: flex;
+  overflow: scroll;
+  gap: 10px;
+  margin: 20px auto;
+}
+
+.hourly-forecast {
+  max-width: 20%;
+}
+
+/*# sourceMappingURL=style.css.map */
